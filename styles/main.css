@@ -1,0 +1,49 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center; 
+
+  font-family: "Montserrat", sans-serif;
+  padding: 10px;
+  margin: 10px auto;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+h1, h2, h3 {
+  margin: 2px 0;
+  color: #333;
+}
+
+p {
+  margin: 1px 0;
+  color: #444;
+}
+
+form {
+  margin: 3px auto; 
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  width: 300px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input[type="text"] {
+  width: 95%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+input[type="submit"] {
+  padding: 8px 15px;
+  background: #333;
+  color: #fff;
+  border: none;
+}
